@@ -1,0 +1,46 @@
+message_id,signature,event_class,action,object_category,change_type,severity,sap_audit_class
+AU1,Logon successful,authentication,success,,,informational,Dialog logon
+AU2,Logon failed,authentication,failure,,,medium,Dialog logon
+AU3,Transaction started,log,started,,,informational,Transaction start
+AU4,Start of a transaction refused,log,blocked,,,low,Transaction start
+AU5,RFC logon successful,authentication,success,,,informational,RFC logon
+AU6,RFC logon failed,authentication,failure,,,medium,RFC logon
+AU7,User created,change,created,user,AAA,medium,User master change
+AU8,User deleted,change,deleted,user,AAA,medium,User master change
+AU9,User locked,change,modified,user,AAA,low,User master change
+AUA,User unlocked,change,modified,user,AAA,medium,User master change
+AUB,Authorizations of a user changed,change,modified,authorization,AAA,high,User master change
+AUC,Logoff,log,logoff,,,informational,Dialog logon
+AUD,User master record changed,change,modified,user,AAA,medium,User master change
+AUE,Audit configuration changed,change,modified,audit,configuration,critical,System
+AUF,Audit filter activated,change,modified,audit,configuration,high,System
+AUI,Audit filter deactivated,change,modified,audit,configuration,critical,System
+AUJ,Audit switched on or off,change,modified,audit,configuration,critical,System
+AUG,Application server started,log,started,,,informational,System
+AUH,Application server stopped,log,stopped,,,medium,System
+AUK,RFC call successful,log,allowed,,,informational,RFC call
+AUL,RFC call failed,log,blocked,,,low,RFC call
+AUM,User locked after wrong passwords,authentication,failure,,,high,Dialog logon
+AUN,Lock after wrong passwords removed,change,modified,user,AAA,medium,User master change
+AUO,"Logon failed, other reason",authentication,failure,,,medium,Dialog logon
+AUP,Transaction locked,change,modified,transaction,configuration,medium,Transaction start
+AUQ,Transaction unlocked,change,modified,transaction,configuration,high,Transaction start
+AUR,Authorization or profile created,change,created,authorization,AAA,medium,User master change
+AUS,Authorization or profile deleted,change,deleted,authorization,AAA,medium,User master change
+AUT,Authorization or profile changed,change,modified,authorization,AAA,medium,User master change
+AUU,Authorization or profile activated,change,modified,authorization,AAA,medium,User master change
+AUW,Report started,log,started,,,informational,Report start
+AUX,Start of a report refused,log,blocked,,,low,Report start
+AUY,Data downloaded to a file,data_access,read,,,medium,Other events
+BU1,Password check failed,authentication,failure,,,medium,Dialog logon
+BU2,Password changed for a user,change,modified,user,AAA,medium,User master change
+CUK,ABAP debugging started,change,modified,debugging,configuration,high,Other events
+CUL,Value changed in the ABAP debugger,change,modified,debugging,configuration,critical,Other events
+CUM,Jump in the ABAP debugger,change,modified,debugging,configuration,critical,Other events
+CUN,Process stopped from the debugger,change,modified,debugging,configuration,high,Other events
+CUO,Database change from the debugger,change,modified,debugging,configuration,critical,Other events
+DU9,Direct access to a table,data_access,read,,,medium,Other events
+DUI,RFC callback executed,log,allowed,,,medium,RFC call
+DUJ,RFC callback refused,log,blocked,,,high,RFC call
+EU1,Changes to the system allowed or blocked,change,modified,system setting,configuration,critical,System
+EU2,Client setting changed,change,modified,system setting,configuration,critical,System
